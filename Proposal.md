@@ -9,5 +9,10 @@
 *  Then, search symbols in tag and show laundry method by text
 
 ### System overview
-![image](graduation-project/WIKI/proposal1.png) ![image](graduation-project/WIKI/proposal2.png) ![image](graduation-project/WIKI/proposal3.png)
+![image](./WIKI/proposal1.png) ![image](./WIKI/proposal2.png) ![image](./WIKI/proposal3.png)
+
+### Description
+Our program detect picture of care tag which user take.
+And do image processing to detect symbols in care tag easily.
+Then, recognize symbols using YOLO v2 and show how to wash clothes in text.
 
