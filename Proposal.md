@@ -12,7 +12,6 @@
 ![image](./WIKI/proposal1.png) ![image](./WIKI/proposal2.png) ![image](./WIKI/proposal3.png)
 
 ### Description
-Our program detect picture of care tag which user take.\n
-And do image processing to detect symbols in care tag easily.\n
-Then, recognize symbols using YOLO v2 and show how to wash clothes in text.\n
-
+Our program detect picture of care tag which user take.<br/>
+And do image processing to detect symbols in care tag easily.<br/>
+Then, recognize symbols using YOLO v2 and show how to wash clothes in text.<br/>
