@@ -9,4 +9,4 @@
 *  Then, search symbols in tag and show laundry method by text
 
 ### System overview
-![그림3|50px](https://user-images.githubusercontent.com/23092112/59430972-ac285c00-8e1e-11e9-9fd3-19c3cc971713.png)
+![그림3](https://user-images.githubusercontent.com/23092112/59430972-ac285c00-8e1e-11e9-9fd3-19c3cc971713.png){: width="100" height="100"}
