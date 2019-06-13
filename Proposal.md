@@ -9,4 +9,4 @@
 *  Then, search symbols in tag and show laundry method by text
 
 ### System overview
-![title](/WIKI/proposal1.png)
+![image](/WIKI/proposal1.png)
