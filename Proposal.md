@@ -4,5 +4,8 @@
 3. So we have experienced unwanted results such as pulling out favorite clothing from washing machine shrunken, being discolored or being damaged.
 
 ### Functions
-*  Just take a picture of care tag, then detect symbols and show laundry method in text.
-*  
+*  Just take a picture of care tag
+*  If image was blur, make it clear using image processing
+*  Then, search symbols in tag and show laundry method by text
+
+### System overview
