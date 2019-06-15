@@ -13,8 +13,7 @@
 
 ### System overview
 **In Sequence**<br/>
-![image](https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal4.png)
-<img src="./WIKI/proposal4.png" width="400"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal4.png" width="400"></img>
 <br/>**Structure**<br/>
 <img src="./WIKI/proposal6.png" width="400"></img> 
 
