@@ -15,7 +15,7 @@
 **In Sequence**<br/>
 <img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal4.png" width="400"></img>
 <br/>**Structure**<br/>
-<img src="./WIKI/proposal6.png" width="400"></img> 
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal6.png" width="400"></img> 
 
 ### Description
 This program recognize care symbols in tag by image processing and Yolo v2.<br/>
@@ -28,15 +28,15 @@ The following information can be displayed.
 * Standard of symbols
 * Informaion about symbol
 
-<img src="./WIKI/proposal5.png" width="50%"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal5.png" width="50%"></img>
 <br/><br/>
 
 ### Using Technology
 1. Image processing<br/>
-<img src="./WIKI/proposal7.png" width="50%"></img><br/>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal7.png" width="50%"></img><br/>
 * System processes image to recognize care tag which is bad quality or wrinkled
 2. Image Detecting<br/>
-<img src="./WIKI/proposal3.png" width="50%"></img><br/>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/proposal3.png" width="50%"></img><br/>
 * System recognizes symbols in processed image of care tag
 3. Show instructions<br/>
 * System show instructions of recognizes symbols with comparing data in database
