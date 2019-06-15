@@ -1,1 +1,1 @@
-Welcome to 애지중지(愛䙙重䙙) wiki!
+Welcome to A_very_dear_mind(애지중지)-wiki!
