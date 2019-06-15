@@ -1,23 +1,43 @@
-# graduation-project
-가천대학교 졸업작품 2분반<br/>
+# 애지중지(愛䙙重䙙)
+가천대학교 소프트웨어학과 졸업작품 2분반<br/>
 양한진, 이준수, 황병훈
 
 ### Motivation
 1. Most of us do not tend to pay attention to the care symbols on the label of clothes.
 2. Also, the laundry method varies according to type of clothes.
-3. So we have experienced unwanted results such as pulling out favorite clothing from washing machine shrunken, being discolored or being damaged.
+3. So we have experienced unwanted results like shrunken, being discolored or being damaged clothes by wrong laundry method.
+4. This unwanted result can not be compensation by company
 
-### Description
-  Our program detect picture of care tag which user take.<br/>
-  And do image processing to detect symbols in care tag easily.<br/>
-  Then, recognize symbols using YOLO v2 and show how to wash clothes in text.<br/>
+### Purpose
+* **Provide service that people can know laundry method easily**
 
 ### System overview
-<div>
-<img src="./WIKI/proposal1.png" width="250"></img> 
-<img src="./WIKI/proposal2.png" width="250"></img>
-<img src="./WIKI/proposal3.png" width="250"></img>
-</div>
+**In Sequence**<br/>
+<img src="./WIKI/proposal4.png" width="400"></img>
+<br/>**Structure**<br/>
+<img src="./WIKI/proposal6.png" width="400"></img> 
 
-### System interaction
-<img src="./WIKI/proposal4.png" width="50%"></img>
+### Description
+This program recognize care symbols in tag by image processing and Yolo v2.<br/>
+Users can know laundry method of user's clothes easily by just taking a picture of care tag<br/>
+<br/>
+The following information can be displayed.
+<br/>
+
+* Recognized symbols
+* Standard of symbols
+* Informaion about symbol
+
+<img src="./WIKI/proposal5.png" width="50%"></img>
+<br/><br/>
+
+### Using Technology
+1. Image processing<br/>
+<img src="./WIKI/proposal7.png" width="50%"></img><br/>
+* System processes image to recognize care tag which is bad quality or wrinkled
+2. Image Detecting<br/>
+<img src="./WIKI/proposal3.png" width="50%"></img><br/>
+* System recognizes symbols in processed image of care tag
+3. Show instructions<br/>
+* System show instructions of recognizes symbols with comparing data in database
+
