@@ -5,8 +5,8 @@
 # Problems of gathering data
 * At first, we gathered vector image of symbols and learned that image<br/>
 But, we gained **Low detection, Low mAP**<br/>
-<img src = "https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/000003.jpg" width = 300 height = 300 align=left></img>
-<img src = "https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/000009.jpg" width = 300 height = 300 align=left>
+<img src = "https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/000003.jpg" width = 350 height = 300 align=left></img>
+<img src = "https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/000009.jpg" width = 350 height = 300 align=left>
 </img>
 <br/>
 * So we started to gather images of laundry tags
