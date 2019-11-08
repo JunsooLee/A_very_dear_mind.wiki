@@ -1,0 +1,8 @@
+# Gathering Dataset
+1. Searching in Kaggle website but there was no data set.
+2. Using image crawling from Google.
+3. Taking a picture of tags because of insufficient, lots of unnecessary dataset.<br/><br/>
+# Problems of gathering data
+* At first, we gathered vector image of symbols and learned that image<br/>
+But, we gained **Low detection, Low mAP**
+* So we started to gather images of laundry tags
