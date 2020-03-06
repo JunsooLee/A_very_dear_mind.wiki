@@ -9,4 +9,4 @@ But, we gained **Low detection, Low mAP**<br/>
 <img src = "https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/000009.jpg" width = 320 height = 300 align=left>
 </img>
 
-### So we started to gather images of laundry tags
+* So we started to gather **images of laundry tags**
