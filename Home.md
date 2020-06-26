@@ -1,6 +1,6 @@
-Welcome to A_very_dear_mind(애지중지)-wiki!
-
-you can watch this video: </br>
+Welcome to A_very_dear_mind(애지중지)-wiki!<br/>
+For a description of our project, please see Wiki and Read.me.
+Also, you can watch this video: <br/>
 [https://youtu.be/jLvpi1dP_Mk](https://youtu.be/jLvpi1dP_Mk)
 </br></br>
 
