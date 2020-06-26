@@ -1,7 +1,6 @@
-Welcome to A_very_dear_mind(애지중지)-wiki!<br/>
-For a description of our project, please see Wiki and Read.me.<br/>
-Also, you can watch this video: <br/>
-[https://youtu.be/jLvpi1dP_Mk](https://youtu.be/jLvpi1dP_Mk)
+Welcome to A_very_dear_mind(애지중지)-wiki!<br/><br/>
+For a description of our project, please see _WIkI_ and _read.me._<br/>
+Also, you can watch this video: _[https://youtu.be/jLvpi1dP_Mk](https://youtu.be/jLvpi1dP_Mk)_
 </br></br>
 
 <img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/1.png"></img>
