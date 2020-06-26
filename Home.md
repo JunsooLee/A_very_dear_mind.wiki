@@ -1,22 +1,23 @@
 Welcome to A_very_dear_mind(애지중지)-wiki!
 
-you can watch this video.
+you can watch this video: </br>
 [https://youtu.be/jLvpi1dP_Mk](https://youtu.be/jLvpi1dP_Mk)
+</br></br>
 
-![](WIKI/1.png)
-![](WIKI/2.png)
-![](WIKI/3.png)
-![](WIKI/4.png)
-![](WIKI/5.png)
-![](WIKI/6.png)
-![](WIKI/7.png)
-![](WIKI/8.png)
-![](WIKI/9.png)
-![](WIKI/10.png)
-![](WIKI/11.png)
-![](WIKI/12.png)
-![](WIKI/13.png)
-![](WIKI/14.png)
-![](WIKI/15.png)
-![](WIKI/16.png)
-![](WIKI/17.png)
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/1.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/2.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/3.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/4.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/5.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/6.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/7.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/8.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/9.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/10.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/11.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/12.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/13.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/14.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/15.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/16.png"></img>
+<img src="https://github.com/JunsooLee/A_very_dear_mind/blob/master/WIKI/17.png"></img>
