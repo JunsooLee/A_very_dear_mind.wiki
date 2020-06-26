@@ -5,5 +5,12 @@ you can watch this video.
 
 ![](WIKI/1.png)
 ![](WIKI/2.png)
+![](WIKI/3.png)
+![](WIKI/4.png)
+![](WIKI/5.png)
+![](WIKI/6.png)
+![](WIKI/7.png)
+![](WIKI/8.png)
+![](WIKI/1.png)
 ![](WIKI/1.png)
 ![](WIKI/1.png)
